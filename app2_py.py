@@ -10,6 +10,8 @@ Original file is located at
 This cell installs Streamlit, writes a simple application script `app.py`, and displays how you can run it.
 """
 
+
+
 # Commented out IPython magic to ensure Python compatibility.
 # %%writefile app.py
 # import streamlit as st
@@ -36,9 +38,4 @@ This cell installs Streamlit, writes a simple application script `app.py`, and d
 # 
 # st.line_chart(chart_data)
 
-"""To run this Streamlit app locally or inside an environment, you would typically run:
-```bash
 pip install streamlit
-streamlit run app.py
-```
-"""
